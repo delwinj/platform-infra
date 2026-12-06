@@ -1,0 +1,17 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+.terraform.tfstate.lock.info
+*.auto.tfvars
+secret.tfvars
+
+# Kubernetes / secrets
+kubeconfig*
+*.kubeconfig
+*.key
+*.pem
+sealed-secrets-key*
+.env
